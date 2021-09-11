@@ -190,7 +190,7 @@ In addition to the simple usage, TPOT has another advantage concerning its outpu
 **Disadvantages:**
 * Weak assessment of results.
 * No visualization of results.
-* No immediate way to save the constructed pipeline (picke has failed to produce an object during the empirical tests).
+* No immediate way to save the constructed pipeline (pickle has failed to produce an object during the empirical tests).
 
 **Useful links:**
 * [Documentation](https://epistasislab.github.io/tpot/).
