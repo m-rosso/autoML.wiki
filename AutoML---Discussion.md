@@ -357,6 +357,9 @@ As MLJAR, PyCaret is an AutoML tool with great emphasis on the control the user 
         * [Documentation](https://autokeras.com/).
         * [Github page](https://github.com/keras-team/autokeras?spm=a2c65.11461447.0.0.68b37903FriPcD).
 
+----------------
+Check the folder of [empirical tests](https://github.com/m-rosso/autoML/tree/main/Empirical%20Tests) for codes and discussion comparing selected AutoML tools (Auto-sklearn, TPOT, MLJAR, and PyCaret).
+
 --------------
 <a id='references'></a>
 #### References
